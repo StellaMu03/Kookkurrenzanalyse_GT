@@ -1,7 +1,7 @@
 ---
 title: "Korpuslinguistische Analyse: Begriffskategorien der Solingen-Studie"
 subtitle: "Kookkurrenzanalyse auf Basis der Leipzig Corpora Collection"
-author: "Stella Müller"
+author: "SM"
 date: "`r format(Sys.Date(), '%d.%m.%Y')`"
 output:
   html_document:
